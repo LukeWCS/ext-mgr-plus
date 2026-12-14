@@ -1,3 +1,9 @@
+#### 3.1.1-b2
+* Reines Formatierungs-Update um Änderungen bei Code und Formatierung trennen zu können:
+  * Doc-Blöcke korrekt ausgerichtet.
+  * Kommentare mit `/* ... */` formatiert anstatt `//`, damit diese nicht mit deaktiviertem Code verwechselt werden. Das bezieht sich auf fast alle Dateien.
+  * Im ExtMgr JavaScript die Einrückung korrigiert.
+
 #### 3.1.1-b1
 * Fix: Version Constraint für Composer Installer in `composer.json` auf `^1.0 || ^2.0` korrigiert.
 * ACP Template:

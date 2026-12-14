@@ -1,18 +1,18 @@
 <?php
 /**
-*
-* Extension Manager Plus. An extension for the phpBB Forum Software package.
-*
-* @copyright (c) 2022, LukeWCS, https://www.wcsaga.org
-* @license GNU General Public License, version 2 (GPL-2.0-only)
-*
-* Note: This extension is 100% genuine handcraft and consists of selected
-*       natural raw materials. There was no AI involved in making it.
-*
-*/
+ *
+ * Extension Manager Plus. An extension for the phpBB Forum Software package.
+ *
+ * @copyright (c) 2022, LukeWCS, https://www.wcsaga.org
+ * @license GNU General Public License, version 2 (GPL-2.0-only)
+ *
+ * Note: This extension is 100% genuine handcraft and consists of selected
+ *       natural raw materials. There was no AI involved in making it.
+ *
+ */
 
-/**
-* DO NOT CHANGE
+/*
+	DO NOT CHANGE
 */
 if (!defined('IN_PHPBB'))
 {
@@ -24,23 +24,24 @@ if (empty($lang) || !is_array($lang))
 	$lang = [];
 }
 
-// DEVELOPERS PLEASE NOTE
-//
-// All language files should use UTF-8 as their encoding and the files must not contain a BOM.
-//
-// Placeholders can now contain order information, e.g. instead of
-// 'Page %s of %s' you can (and should) write 'Page %1$s of %2$s', this allows
-// translators to re-order the output of data while ensuring it remains correct
-//
-// You do not need this where single placeholders are used, e.g. 'Message %d' is fine
-// equally where a string contains only two placeholders which are used to wrap text
-// in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
-//
-// Some characters you may want to copy&paste:
-// ’ « » “ ” … „ “
+/*
+	DEVELOPERS PLEASE NOTE
 
+	All language files should use UTF-8 as their encoding and the files must not contain a BOM.
+
+	Placeholders can now contain order information, e.g. instead of
+	'Page %s of %s' you can (and should) write 'Page %1$s of %2$s', this allows
+	translators to re-order the output of data while ensuring it remains correct
+
+	You do not need this where single placeholders are used, e.g. 'Message %d' is fine
+	equally where a string contains only two placeholders which are used to wrap text
+	in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
+
+	Some characters you may want to copy&paste:
+	’ « » “ ” … „ “
+ */
 $lang = array_merge($lang, [
-	// info table
+	/* info table */
 	'EXTMGRPLUS_COL_AVAILABLE_EXTENSIONS'	=> 'Verfügbare Erweiterungen',
 	'EXTMGRPLUS_COL_WITH_VERSIONCHECK'		=> 'Mit Versionsprüfung',
 	'EXTMGRPLUS_COL_LAST_VERSIONCHECK'		=> 'Letzte Versionsprüfung',
@@ -54,11 +55,11 @@ $lang = array_merge($lang, [
 		1									=> '%2$s (%3$u Sek. / %1$u Fehler)',
 	],
 
-	// link bar
+	/* link bar */
 	'EXTMGRPLUS_LINK_EXT_PROPERTIES'		=> 'Eigenschaften der Erweiterungen',
 	'EXTMGRPLUS_LINK_SAVE_CHECKBOXES'		=> 'Speichern',
 
-	// settings order and ignore
+	/* settings order and ignore */
 	'EXTMGRPLUS_SECTION_SETTINGS'			=> 'Einstellungen (Plus)',
 	'EXTMGRPLUS_ORDER'						=> '%s Reihenfolge & Abhängigkeit',
 	'EXTMGRPLUS_ORDER_EXPLAIN'				=> 'In dieser Spalte können Sie Reihenfolge-Gruppen im Bereich 0 bis 99 für die Aktionen „Ausgewählte aktivieren“ und „Ausgewählte deaktivieren“ definieren. Damit können Erweiterungen, von denen andere Erweiterungen abhängig sind, vor diesen aktiviert werden, um Fehlermeldungen zu vermeiden. Erweiterungen die zu einer solchen Gruppe gehören, werden zuerst aktiviert und zwar beginnend bei Gruppe 0, dann Gruppe 1 und so weiter. Erweiterungen ohne Gruppe werden als letztes aktiviert. Beim Deaktivieren ist die Reihenfolge umgekehrt.',
@@ -67,7 +68,7 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_IGNORE'						=> '%s Ignorieren',
 	'EXTMGRPLUS_IGNORE_EXPLAIN'				=> 'In dieser Spalte können Sie festlegen, welche Erweiterungen bei den Aktionen „Ausgewählte aktivieren“ und „Ausgewählte deaktivieren“ ignoriert werden sollen. Ignorierte Erweiterungen können in der Erweiterungen-Liste nicht mehr ausgewählt werden und bei solchen Erweiterungen werden auch keine neuen Migrationen ermittelt und angezeigt. Wenn bei einer ignorierten Erweiterung eine Reihenfolge-Gruppe definiert wurde, dann bleibt diese erhalten, sie hat jedoch keine Bedeutung mehr.',
 
-	// ext manager
+	/* ext manager */
 	'EXTMGRPLUS_COL_CDB'					=> 'Validierte Erweiterung',
 	'EXTMGRPLUS_COL_MIGRATIONS'				=> 'Neue Migrationen',
 	'EXTMGRPLUS_COL_SELECT'					=> 'Auswählen',
@@ -79,7 +80,7 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_EXTENSIONS_DISABLED'		=> 'Deaktivierte Erweiterungen: %u',
 	'EXTMGRPLUS_EXTENSIONS_NOT_INSTALLED'	=> 'Nicht installierte Erweiterungen: %u',
 
-	// tooltips
+	/* tooltips */
 	'EXTMGRPLUS_TOOLTIP_HAS_MIGRATION'		=> 'Diese Erweiterung hat neue Migrationen, die beim aktivieren der Erweiterung übernommen werden.',
 	'EXTMGRPLUS_TOOLTIP_DISABLE_ALL'		=> 'Alle ausgewählten Erweiterungen deaktivieren.',
 	'EXTMGRPLUS_TOOLTIP_ENABLE_ALL'			=> 'Alle ausgewählten Erweiterungen aktivieren.',
@@ -88,7 +89,7 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_TOOLTIP_SELECT_ALL'			=> 'Alle Erweiterungen auswählen oder abwählen.',
 	'EXTMGRPLUS_TOOLTIP_SELECT'				=> 'Erweiterung auswählen.',
 	'EXTMGRPLUS_TOOLTIP_IS_LOCKED'			=> 'Die Auswahl dieser Erweiterung ist wegen neuer Migrationen gesperrt.',
-	// tooltips icons
+	/* tooltips icons */
 	'EXTMGRPLUS_TOOLTIP_CDB_EXT'			=> 'Das ist eine validierte Erweiterung.',
 	'EXTMGRPLUS_TOOLTIP_CDB_EXT_OFFICIAL'	=> 'Das ist eine offizielle Erweiterung von phpBB.com.',
 	'EXTMGRPLUS_TOOLTIP_OUTDATED'			=> 'Die installierte Version dieser Erweiterung ist veraltet.',
@@ -98,7 +99,7 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_TOOLTIP_IS_IGNORED'			=> 'Diese Erweiterung wird von „Extension Manager Plus“ ignoriert.',
 	'EXTMGRPLUS_TOOLTIP_SETTINGS'			=> 'Das primäre Einstellungsmodul dieser Erweiterung aufrufen.',
 
-	// misc
+	/* misc */
 	'EXTMGRPLUS_EXTENSION_PLURAL'			=> [
 		0									=> '0 Erweiterungen',
 		1									=> '1 Erweiterung',
@@ -111,11 +112,11 @@ $lang = array_merge($lang, [
 	],
 	'EXTMGRPLUS_SPOILER_LABEL'				=> 'Erklärung',
 
-	// details
+	/* details */
 	'EXTMGRPLUS_DETAILS_CDB_PAGE'			=> 'Seite der phpBB-Erweiterungsdatenbank',
 	'EXTMGRPLUS_DETAILS_VERSION_URL'		=> 'Link zur Versionsdatei',
 
-	// messages
+	/* messages */
 	'EXTMGRPLUS_MSG_CONFIRM_DISABLE'		=> 'Sind Sie sich sicher, dass Sie %s deaktivieren möchten?',
 	'EXTMGRPLUS_MSG_CONFIRM_ENABLE'			=> 'Sind Sie sich sicher, dass Sie %s aktivieren möchten?',
 	'EXTMGRPLUS_MSG_EXT_PROPERTIES_SAVED'	=> 'Eigenschaften der Erweiterungen erfolgreich gespeichert.',
@@ -127,7 +128,7 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_MSG_ACTIVATION_FAILED'		=> 'Die folgenden Erweiterungen konnten nicht aktiviert werden:',
 	'EXTMGRPLUS_MSG_SAFE_TIME_EXCEEDED'		=> 'Der Toleranzbereich (%u Sekunden) der maximalen PHP Ausführungszeit wurde überschritten.',
 	'EXTMGRPLUS_MSG_SELF_DISABLE'			=> 'Hinweis: Die Erweiterung „Extension Manager Plus“ wird ebenfalls deaktiviert.',
-	// messages versioncheck
+	/* messages versioncheck */
 	'EXTMGRPLUS_MSG_VERSIONCHECK_HINT'		=> 'Die Erweiterungen werden auf neue Versionen geprüft.',
 	'EXTMGRPLUS_MSG_VERSIONCHECK_BLOCK'		=> 'Aktueller Block (maximal %s)',
 	'EXTMGRPLUS_MSG_VERSIONCHECK_PROGRESS'	=> 'Erweiterungen geprüft: %1$u / %2$u',

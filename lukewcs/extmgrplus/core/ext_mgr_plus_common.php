@@ -1,15 +1,15 @@
 <?php
 /**
-*
-* Extension Manager Plus. An extension for the phpBB Forum Software package.
-*
-* @copyright (c) 2022, LukeWCS, https://www.wcsaga.org
-* @license GNU General Public License, version 2 (GPL-2.0-only)
-*
-* Note: This extension is 100% genuine handcraft and consists of selected
-*       natural raw materials. There was no AI involved in making it.
-*
-*/
+ *
+ * Extension Manager Plus. An extension for the phpBB Forum Software package.
+ *
+ * @copyright (c) 2022, LukeWCS, https://www.wcsaga.org
+ * @license GNU General Public License, version 2 (GPL-2.0-only)
+ *
+ * Note: This extension is 100% genuine handcraft and consists of selected
+ *       natural raw materials. There was no AI involved in making it.
+ *
+ */
 
 namespace lukewcs\extmgrplus\core;
 
@@ -155,10 +155,10 @@ class ext_mgr_plus_common
 		}
 
 		$error_type = [
-			E_USER_NOTICE					=> 0, // green box
-			E_USER_WARNING					=> 1, // red box
-			E_USER_NOTICE + E_USER_WARNING	=> 2, // orange box
-			E_USER_NOTICE + E_USER_ERROR	=> 3, // green+red box
+			E_USER_NOTICE					=> 0, /* green box     */
+			E_USER_WARNING					=> 1, /* red box       */
+			E_USER_NOTICE + E_USER_WARNING	=> 2, /* orange box    */
+			E_USER_NOTICE + E_USER_ERROR	=> 3, /* green+red box */
 		][$error_level]						?? 2;
 		$this->template->assign_var('EXTMGRPLUS_TRIGGER_ERROR', $error_type);
 		trigger_error($message . $this->back_link($back_link_lang_var), ($error_type > 1) ? E_USER_WARNING : $error_level);

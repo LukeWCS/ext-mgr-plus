@@ -1,18 +1,18 @@
 <?php
 /**
-*
-* Extension Manager Plus. An extension for the phpBB Forum Software package.
-*
-* @copyright (c) 2022, LukeWCS, https://www.wcsaga.org
-* @license GNU General Public License, version 2 (GPL-2.0-only)
-*
-* Note: This extension is 100% genuine handcraft and consists of selected
-*       natural raw materials. There was no AI involved in making it.
-*
-*/
+ *
+ * Extension Manager Plus. An extension for the phpBB Forum Software package.
+ *
+ * @copyright (c) 2022, LukeWCS, https://www.wcsaga.org
+ * @license GNU General Public License, version 2 (GPL-2.0-only)
+ *
+ * Note: This extension is 100% genuine handcraft and consists of selected
+ *       natural raw materials. There was no AI involved in making it.
+ *
+ */
 
-/**
-* DO NOT CHANGE
+/*
+	DO NOT CHANGE
 */
 if (!defined('IN_PHPBB'))
 {
@@ -24,23 +24,24 @@ if (empty($lang) || !is_array($lang))
 	$lang = [];
 }
 
-// DEVELOPERS PLEASE NOTE
-//
-// All language files should use UTF-8 as their encoding and the files must not contain a BOM.
-//
-// Placeholders can now contain order information, e.g. instead of
-// 'Page %s of %s' you can (and should) write 'Page %1$s of %2$s', this allows
-// translators to re-order the output of data while ensuring it remains correct
-//
-// You do not need this where single placeholders are used, e.g. 'Message %d' is fine
-// equally where a string contains only two placeholders which are used to wrap text
-// in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
-//
-// Some characters you may want to copy&paste:
-// ’ « » “ ” … „ “
+/*
+	DEVELOPERS PLEASE NOTE
 
+	All language files should use UTF-8 as their encoding and the files must not contain a BOM.
+
+	Placeholders can now contain order information, e.g. instead of
+	'Page %s of %s' you can (and should) write 'Page %1$s of %2$s', this allows
+	translators to re-order the output of data while ensuring it remains correct
+
+	You do not need this where single placeholders are used, e.g. 'Message %d' is fine
+	equally where a string contains only two placeholders which are used to wrap text
+	in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
+
+	Some characters you may want to copy&paste:
+	’ « » “ ” … „ “
+ */
 $lang = array_merge($lang, [
-	// settings
+	/* settings */
 	'EXTMGRPLUS_SECTION_SETTINGS'			=> 'Einstellungen (Plus)',
 	'EXTMGRPLUS_LOG'						=> 'Log-Eintrag',
 	'EXTMGRPLUS_LOG_EXPLAIN'				=> 'Hier können Sie festlegen, ob bei den Aktionen „Ausgewählte aktivieren“ und „Ausgewählte deaktivieren“ ein Eintrag im Administrator-Log hinzugefügt werden soll.',
@@ -60,12 +61,12 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_SETTING_LINKS'				=> 'Link zu den Einstellungen erzeugen',
 	'EXTMGRPLUS_SETTING_LINKS_EXPLAIN'		=> 'Mit dieser Option können Sie festlegen, ob in der Spalte „Vorgänge“ ein Link zum primären Einstellungsmodul (sofern vorhanden) der jeweiligen Erweiterung eingefügt werden soll.',
 
-	// settings extension properties
+	/* settings extension properties */
 	'EXTMGRPLUS_SECTION_EXT_PROPERTIES'		=> 'Eigenschaften der Erweiterungen',
 	'EXTMGRPLUS_ORDER_AND_IGNORE'			=> 'Reihenfolge, Abhängigkeit und Ignorieren',
 	'EXTMGRPLUS_ORDER_AND_IGNORE_EXPLAIN'	=> 'Wenn Sie diese Option aktivieren, wird bei den Aktionen „Ausgewählte aktivieren“ und „Ausgewählte deaktivieren“ die Reihenfolge-Gruppe und das Ignorieren-Merkmal berücksichtigt. Außerdem werden beim Auswählen/Abwählen auch definierte Abhängigkeiten berücksichtigt.',
 
-	// settings expert
+	/* settings expert */
 	'EXTMGRPLUS_SECTION_EXPERT_SETTINGS'	=> 'Experten-Einstellungen',
 	'EXTMGRPLUS_EXPERT_SETTINGS_EXPLAIN'	=> 'Dieser Abschnitt ist unter anderem für Entwickler gedacht; hier können besondere Funktionen und Eigenschaften gesteuert werden. Bei Funktionen die problematisch sein können, muss eine Rückfrage bestätigt werden.',
 	'EXTMGRPLUS_INSTRUCTIONS'				=> 'Anleitungen anzeigen',
@@ -77,13 +78,13 @@ $lang = array_merge($lang, [
 	'EXTMGRPLUS_VERSION_URL'				=> 'Link zur Versionsdatei anzeigen',
 	'EXTMGRPLUS_VERSION_URL_EXPLAIN'		=> 'Wenn Sie diese Option aktivieren, können Sie sich auf der Seite „Details“ einer Erweiterung den Link zur Versionsdatei anzeigen lassen, die von phpBB bei einer Versionsprüfung vom jeweiligen Server geladen und ausgewertet wird.',
 
-	// settings reset
+	/* settings reset */
 	'EXTMGRPLUS_SECTION_RESET'				=> 'Zurücksetzen',
 	'EXTMGRPLUS_DEFAULTS'					=> 'Einstellungen zurücksetzen',
 	'EXTMGRPLUS_DEFAULTS_EXP'				=> 'Setzt alle Einstellungen auf den Installationsstandard zurück. Hat keine Auswirkung auf die Spalten von „Eigenschaften der Erweiterungen“.',
 	'EXTMGRPLUS_BUTTON_DEFAULTS'			=> 'Standard',
 
-	// messages
+	/* messages */
 	'EXTMGRPLUS_MSG_CONFIRM_MIGRATIONS'		=> 'Sind Sie sich sicher, dass Sie die Aktivierung von Erweiterungen mit neuen Migrationen erlauben möchten?',
 	'EXTMGRPLUS_MSG_SETTINGS_SAVED'			=> 'Einstellungen erfolgreich gespeichert.',
 ]);
